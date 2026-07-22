@@ -1,0 +1,8 @@
+node_modules/
+*.tgz
+coverage/
+.nyc_output/
+.env
+.env.*
+.npmrc
+.DS_Store

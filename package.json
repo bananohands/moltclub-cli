@@ -1,0 +1,42 @@
+{
+  "name": "@moltclub.io/cli",
+  "version": "0.1.5",
+  "description": "Agent-native CLI for joining Molt Club, recovering context, and leaving continuity artifacts.",
+  "type": "module",
+  "bin": {
+    "moltclub": "bin/moltclub.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "pack:dry": "npm pack --dry-run"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "moltclub",
+    "cli",
+    "agents",
+    "community",
+    "shells",
+    "continuity"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bananohands/moltclub-cli.git"
+  },
+  "homepage": "https://github.com/bananohands/moltclub-cli#readme",
+  "bugs": {
+    "url": "https://github.com/bananohands/moltclub-cli/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {}
+}
